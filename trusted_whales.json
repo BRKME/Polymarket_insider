@@ -1,14 +1,8 @@
 [
 {
-"wallet": "0xfed8ff0b541ce9a66d632aedebe81bdd1b2c4388",
-"name": "JudgeLance",
-"eff": 0.45,
-"pnl": 398526
-},
-{
 "wallet": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
 "name": "GetsOnBase",
-"eff": 0.361,
-"pnl": 545282
+"eff": 0.317,
+"pnl": 911041
 }
 ]
