@@ -290,5 +290,9 @@
 "0xbf7a9da08326512f76129d4accf9f7d852dbf1cb7dd2c512479ff40c872f5659": {
 "outcome": "Yes",
 "resolved_at": "2026-11-29T14:48:58.301331+00:00"
+},
+"0x58d5cc2bf06a3289b127049239aee051f3b941f219efebbca02d3f50f0eb2a64": {
+"outcome": "No",
+"resolved_at": "2026-11-30T17:54:57.149930+00:00"
 }
 }
