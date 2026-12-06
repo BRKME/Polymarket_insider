@@ -1,8 +1,20 @@
 [
 {
+"wallet": "0x3c66ff62e1b872b1381678c9855bb5b73efc0491",
+"name": "Libratus007",
+"eff": 0.338,
+"pnl": 222703
+},
+{
 "wallet": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
 "name": "GetsOnBase",
-"eff": 0.317,
-"pnl": 911041
+"eff": 0.33,
+"pnl": 1317657
+},
+{
+"wallet": "0xa3358ec2bd77abb2287f8d0db21597fa98cd7624",
+"name": "streajjkti888",
+"eff": 0.307,
+"pnl": 369038
 }
 ]
