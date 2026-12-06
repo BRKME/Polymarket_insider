@@ -294,5 +294,9 @@
 "0x58d5cc2bf06a3289b127049239aee051f3b941f219efebbca02d3f50f0eb2a64": {
 "outcome": "No",
 "resolved_at": "2026-11-30T17:54:57.149930+00:00"
+},
+"0xcd2640464754b9a894ffec98ac11554fdd507ea89ca01237eabb3a6de4a606e6": {
+"outcome": "Yes",
+"resolved_at": "2026-12-06T14:56:20.192392+00:00"
 }
 }
