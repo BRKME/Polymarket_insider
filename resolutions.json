@@ -298,5 +298,17 @@
 "0xcd2640464754b9a894ffec98ac11554fdd507ea89ca01237eabb3a6de4a606e6": {
 "outcome": "Yes",
 "resolved_at": "2026-12-06T14:56:20.192392+00:00"
+},
+"0x80b3af88cb991980e8da1ce86b9794a0957f96ec98c29319dd7ba65e9744d82b": {
+"outcome": "Yes",
+"resolved_at": "2026-12-09T19:45:40.609004+00:00"
+},
+"0x059db22dae2d735516017d47d1def0ea43e5d7221259c3aaa60c090d32566d4e": {
+"outcome": "Yes",
+"resolved_at": "2026-12-09T19:45:42.073430+00:00"
+},
+"0x73d8a8208d23a74937d114a713d6a56cd4161a1068056c52ac74c8419c99da7c": {
+"outcome": "Yes",
+"resolved_at": "2026-12-09T19:45:43.513959+00:00"
 }
 }
