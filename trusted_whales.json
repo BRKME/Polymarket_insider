@@ -1,8 +1,20 @@
 [
 {
-"wallet": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
-"name": "0xb14d2301f9efb07805",
-"eff": 0.303,
-"pnl": 298662
+"wallet": "0x58b3380f71bd6c706dd398a5e60bde55fa3a653c",
+"name": "timetowander",
+"eff": 1.611,
+"pnl": 260011
+},
+{
+"wallet": "0x4aefed77846f1b884bcbfb9e63acb351c2be9337",
+"name": "P1kaso",
+"eff": 0.878,
+"pnl": 265587
+},
+{
+"wallet": "0x2112103a575ebfc82e352e875ce22544fc12b871",
+"name": "CheongLeyenda",
+"eff": 0.508,
+"pnl": 240063
 }
 ]
