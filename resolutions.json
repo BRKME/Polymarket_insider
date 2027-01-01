@@ -346,5 +346,41 @@
 "0x6557ff312837c0707d82bc2def893572289e012cff21a264593c6551f85d7e50": {
 "outcome": "Yes",
 "resolved_at": "2026-12-31T13:43:18.332100+00:00"
+},
+"0x7e50b661a2bedc670bcf32fc9ece12616f6fc4fba5dbe8526292bf3447374009": {
+"outcome": "Yes",
+"resolved_at": "2027-01-01T14:15:22.478602+00:00"
+},
+"0x752fa61c93f16c4b15e85b0bd438d9c684176b0ea7b319a84c8aca34616e8a8c": {
+"outcome": "Yes",
+"resolved_at": "2027-01-01T14:15:23.903047+00:00"
+},
+"0xcf25ccc8360f3952139fb5e3f14cb9bb0636cb53d0e30e947321ceccab7e9780": {
+"outcome": "Yes",
+"resolved_at": "2027-01-01T14:15:25.352251+00:00"
+},
+"0x46ca741da4abd7ffa993f59ac65bfe83de43ae027accac71d263a493e44064e7": {
+"outcome": "No",
+"resolved_at": "2027-01-01T14:15:26.807179+00:00"
+},
+"0xf35f7e818e58b63a996f909956b0ea1ad5c6517653cb4e67ce735e3666443920": {
+"outcome": "Yes",
+"resolved_at": "2027-01-01T14:15:28.262025+00:00"
+},
+"0x990d1d3e4d9b120eafce967dc06753b79aa0a6c6f4a92b528fb31fbb7bdb99be": {
+"outcome": "Yes",
+"resolved_at": "2027-01-01T14:15:28.754966+00:00"
+},
+"0xbb379a14cd03f68c35c279ddbd928a6326f4fd2e21827f8cdaaf59715d6df50e": {
+"outcome": "No",
+"resolved_at": "2027-01-01T14:15:30.199784+00:00"
+},
+"0xc68fea7daba83292fdd7bb704f26d38c4f678cbc2ff69c4175d47c55e74b4321": {
+"outcome": "Yes",
+"resolved_at": "2027-01-01T14:15:31.650424+00:00"
+},
+"0xd1796c09d0d6f876f8580086ae9808ec991784e3a74b25a1830a25de71a78c96": {
+"outcome": "Yes",
+"resolved_at": "2027-01-01T14:15:33.108652+00:00"
 }
 }
